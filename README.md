@@ -1,11 +1,52 @@
-<div align="center">
+# TradeManager
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A premium dashboard for manual binary option trade tracking, session management, and performance analysis.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **Dashboard**: Overview of trading performance.
+- **Active Session**: Track trades in real-time.
+- **Trade Journal**: Detailed log of all trades.
+- **Reports**: Analyze your trading history.
+- **Settings**: Configure your trading preferences.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Getting Started
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
 
-</div>
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd <repository-directory>
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up environment variables:
+   Copy `.env.example` to `.env` and fill in your Gemini API key if required.
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Deployment
+
+### Vercel
+This project is ready to be deployed on Vercel. 
+1. Push your code to a GitHub repository.
+2. Import the project in Vercel.
+3. Vercel will automatically detect the Vite framework and configure the build settings (`npm run build` and `dist` output directory).
+4. Add your environment variables (e.g., `GEMINI_API_KEY`) in the Vercel project settings.
+5. Deploy!
+
+The included `vercel.json` ensures that client-side routing works correctly.
